@@ -1,0 +1,13 @@
+---
+ajg:
+  info:
+    app:
+      encoding: '@project.build.sourceEncoding@'
+      java:
+        version: '@java.version@'
+      name: '@project.name@'
+      version: '@project.version@'
+
+server:
+  port: ${ENV_PORT:10443}
+
